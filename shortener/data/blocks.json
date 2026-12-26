@@ -1,0 +1,707 @@
+{
+ "version": "0.1.0",
+ "language": "de",
+ "about": "Standardsätze amtlicher Warnungen und ihre Kurzformen. BBK-ISC-…: amtliche Handlungsempfehlungen (Bausteine des Modularen Warnsystems), Wortlaut aus veröffentlichten Warnungen 2021-2026. MH-P-…: häufig wiederkehrende Sätze, die Behörden selbst formulieren. Die Kurzformen sind ein Entwurf und vom Betreiber zu prüfen. kind: action = Handlungsanweisung, calm = Entwarnendes (bleibt auch bei Entwarnung), media = Verweis auf Medien (einstellbar), info = keine Anweisung (entfällt). seen = Verwendungen im ausgewerteten Material.",
+ "blocks": [
+  {
+   "id": "BBK-ISC-001",
+   "kind": "action",
+   "text": "Meiden Sie das betroffene Gebiet.",
+   "short": "Gebiet meiden",
+   "seen": 899
+  },
+  {
+   "id": "BBK-ISC-002",
+   "kind": "action",
+   "text": "Meiden Sie den Gefährdungsbereich.",
+   "short": "Gefahrenbereich meiden",
+   "seen": 56
+  },
+  {
+   "id": "BBK-ISC-003",
+   "kind": "action",
+   "text": "Verlassen Sie sofort das betroffene Gebiet.",
+   "short": "Gebiet sofort verlassen",
+   "seen": 73
+  },
+  {
+   "id": "BBK-ISC-004",
+   "kind": "action",
+   "text": "Umfahren Sie das betroffene Gebiet weiträumig.",
+   "short": "weiträumig umfahren",
+   "seen": 348
+  },
+  {
+   "id": "BBK-ISC-005",
+   "kind": "action",
+   "text": "Passen Sie Ihr Verhalten im Straßenverkehr den Verhältnissen an.",
+   "short": "vorsichtig fahren",
+   "seen": 84
+  },
+  {
+   "id": "BBK-ISC-006",
+   "kind": "action",
+   "text": "Vermeiden Sie Autofahrten.",
+   "short": "Autofahrten vermeiden",
+   "seen": 29
+  },
+  {
+   "id": "BBK-ISC-008",
+   "kind": "media",
+   "text": "Schalten Sie das Autoradio ein und achten Sie auf weitere Informationen.",
+   "short": "Autoradio einschalten",
+   "seen": 12
+  },
+  {
+   "id": "BBK-ISC-009",
+   "kind": "media",
+   "text": "Informieren Sie sich in den Medien, zum Beispiel im Lokalradio.",
+   "short": "Lokalradio hören",
+   "seen": 1019
+  },
+  {
+   "id": "BBK-ISC-010",
+   "kind": "media",
+   "text": "Falls möglich, informieren Sie sich in den Medien, zum Beispiel im Lokalradio.",
+   "short": "Lokalradio hören",
+   "seen": 59
+  },
+  {
+   "id": "BBK-ISC-011",
+   "kind": "media",
+   "text": "Hören Sie regionale Radiosender.",
+   "short": "Regionalradio hören",
+   "seen": 4
+  },
+  {
+   "id": "BBK-ISC-012",
+   "kind": "action",
+   "text": "Informieren Sie Ihre Nachbarn.",
+   "short": "Nachbarn informieren",
+   "seen": 401
+  },
+  {
+   "id": "BBK-ISC-013",
+   "kind": "action",
+   "text": "Warnen Sie andere Personen, um den Zutritt zum Gefahrenbereich zu verhindern.",
+   "short": "andere vor Gefahrenbereich warnen",
+   "seen": 3
+  },
+  {
+   "id": "BBK-ISC-014",
+   "kind": "info",
+   "text": "Wir informieren Sie, wenn die Gefahr vorüber ist.",
+   "short": "",
+   "seen": 515
+  },
+  {
+   "id": "BBK-ISC-015",
+   "kind": "action",
+   "text": "Achten Sie auf Durchsagen von Polizei und Feuerwehr.",
+   "short": "auf Durchsagen achten",
+   "seen": 98
+  },
+  {
+   "id": "BBK-ISC-016",
+   "kind": "action",
+   "text": "Folgen Sie den Anweisungen der Einsatzkräfte.",
+   "short": "Einsatzkräften folgen",
+   "seen": 397
+  },
+  {
+   "id": "BBK-ISC-017",
+   "kind": "action",
+   "text": "Wählen Sie nur in Notfällen den Notruf 110 (Polizei) und 112 (Feuerwehr).",
+   "short": "Notruf 110/112 nur im Notfall",
+   "seen": 424
+  },
+  {
+   "id": "BBK-ISC-018",
+   "kind": "action",
+   "text": "Telefonieren Sie nur im äußersten Notfall, damit die Leitungen nicht zusammenbrechen.",
+   "short": "nur im Notfall telefonieren",
+   "seen": 5
+  },
+  {
+   "id": "BBK-ISC-019",
+   "kind": "action",
+   "text": "Falls Sie relevante Beobachtungen gemacht haben, informieren Sie die Polizei (110).",
+   "short": "Beobachtungen der Polizei melden (110)",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-020",
+   "kind": "action",
+   "text": "Leisten Sie bei Bedarf Erste Hilfe, jedoch ohne sich selbst in Gefahr zu begeben.",
+   "short": "Erste Hilfe leisten, ohne Eigengefährdung",
+   "seen": 3
+  },
+  {
+   "id": "BBK-ISC-021",
+   "kind": "action",
+   "text": "Helfen Sie Kindern und anderen hilfsbedürftigen Personen, aber ohne sich selbst zu gefährden.",
+   "short": "Hilfsbedürftigen helfen, ohne Eigengefährdung",
+   "seen": 122
+  },
+  {
+   "id": "BBK-ISC-022",
+   "kind": "action",
+   "text": "Bereiten Sie sich auf eine Evakuierung vor.",
+   "short": "auf Evakuierung vorbereiten",
+   "seen": 86
+  },
+  {
+   "id": "BBK-ISC-023",
+   "kind": "action",
+   "text": "Nehmen Sie nur das Notwendigste mit, insbesondere Ausweise und Bargeld.",
+   "short": "nur Nötigstes mitnehmen (Ausweise, Bargeld)",
+   "seen": 64
+  },
+  {
+   "id": "BBK-ISC-024",
+   "kind": "action",
+   "text": "Sollten Sie Hilfe beim Verlassen Ihrer Wohnung benötigen, nehmen Sie Kontakt mit Ihrer Stadt unter der angegebenen Telefonnummer auf.",
+   "short": "Hilfe beim Verlassen der Wohnung nötig: Stadt anrufen",
+   "seen": 31
+  },
+  {
+   "id": "BBK-ISC-025",
+   "kind": "action",
+   "text": "Schließen Sie alle Fenster und Türen.",
+   "short": "Fenster/Türen zu",
+   "seen": 41
+  },
+  {
+   "id": "BBK-ISC-026",
+   "kind": "action",
+   "text": "Schalten Sie die Belüftung aus und schließen Sie die Fenster.",
+   "short": "Lüftung aus, Fenster zu",
+   "seen": 33
+  },
+  {
+   "id": "BBK-ISC-028",
+   "kind": "action",
+   "text": "Bleiben Sie im Gebäude und warten Sie auf Anweisungen.",
+   "short": "im Gebäude bleiben, Anweisungen abwarten",
+   "seen": 6
+  },
+  {
+   "id": "BBK-ISC-030",
+   "kind": "action",
+   "text": "Meiden Sie den Aufenthalt im Freien. Halten Sie Abstand zu Bäumen, Türmen und Masten. Halten Sie mindesten 20 m Abstand zu Hochspannungsleitungen. Achten Sie auf herumfliegende Gegenstände.",
+   "short": "nicht ins Freie; Abstand zu Bäumen/Türmen/Masten, 20 m zu Hochspannungsleitungen; auf fliegende Teile achten",
+   "seen": 17
+  },
+  {
+   "id": "BBK-ISC-031",
+   "kind": "action",
+   "text": "Meiden Sie Räume unmittelbar unter dem Dachstuhl.",
+   "short": "Räume unterm Dach meiden",
+   "seen": 3
+  },
+  {
+   "id": "BBK-ISC-032",
+   "kind": "action",
+   "text": "Meiden Sie sehr große Räume wie zum Beispiel Hallen, in denen das Dach nicht durch Säulen gestützt wird.",
+   "short": "große Hallen ohne Stützen meiden",
+   "seen": 3
+  },
+  {
+   "id": "BBK-ISC-036",
+   "kind": "action",
+   "text": "Vermeiden Sie alle Gegenstände mit Metallteilen wie Regenschirme oder Fahrräder.",
+   "short": "Gegenstände mit Metallteilen meiden (Schirm, Fahrrad)",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-038",
+   "kind": "action",
+   "text": "Lassen Sie Haus- und Nutztiere nicht ins Freie.",
+   "short": "Tiere nicht ins Freie",
+   "seen": 55
+  },
+  {
+   "id": "BBK-ISC-040",
+   "kind": "action",
+   "text": "Begeben Sie sich in höher liegende Gebäudeteile.",
+   "short": "in höhere Stockwerke gehen",
+   "seen": 9
+  },
+  {
+   "id": "BBK-ISC-041",
+   "kind": "action",
+   "text": "Gehen Sie bei Überschwemmungsgefahr nicht in Keller oder Tiefgaragen.",
+   "short": "nicht in Keller/Tiefgaragen",
+   "seen": 220
+  },
+  {
+   "id": "BBK-ISC-042",
+   "kind": "action",
+   "text": "Bringen Sie persönliche Wertgegenstände in höher liegende Gebäudeteile.",
+   "short": "Wertsachen nach oben bringen",
+   "seen": 85
+  },
+  {
+   "id": "BBK-ISC-045",
+   "kind": "action",
+   "text": "Schalten Sie Strom und Heizungen in gefährdeten Räumen ab. Eine Stromschlaggefahr besteht bereits bei Kondenswasser! Liegt der Stromkasten im überfluteten Raum, betreten Sie diesen nicht, sondern informieren Sie die Feuerwehr (112).",
+   "short": "Strom/Heizung in gefährdeten Räumen aus; überfluteten Raum mit Stromkasten nicht betreten, 112 rufen",
+   "seen": 77
+  },
+  {
+   "id": "BBK-ISC-046",
+   "kind": "action",
+   "text": "Schalten Sie Strom, Gas und Heizungen in gefährdeten Räumen ab. Eine Stromschlaggefahr besteht bereits bei Kondenswasser! Liegt der Stromkasten im überfluteten Raum, betreten Sie diesen nicht, sondern informieren Sie die Feuerwehr (112).",
+   "short": "Strom/Gas/Heizung in gefährdeten Räumen aus; überfluteten Raum mit Stromkasten nicht betreten, 112 rufen",
+   "seen": 8
+  },
+  {
+   "id": "BBK-ISC-047",
+   "kind": "action",
+   "text": "Gehen Sie nicht an Gewässer, die Hochwasser führen. Flutwellen können Sie überraschen und das Ufer kann einbrechen.",
+   "short": "Hochwasser-Gewässern fernbleiben",
+   "seen": 149
+  },
+  {
+   "id": "BBK-ISC-048",
+   "kind": "action",
+   "text": "Schwimmen Sie nicht in überschwemmten Straßen! Auch das Durchschreiten von überschwemmten Unterführungen ist lebensgefährlich! Durch den Druck im Kanal können Schachtabdeckungen hochgedrückt werden. Dabei entsteht ein Sog, durch den eine Person angesaugt werden kann.",
+   "short": "nicht in überfluteten Straßen schwimmen, Unterführungen nicht durchqueren (Lebensgefahr)",
+   "seen": 97
+  },
+  {
+   "id": "BBK-ISC-049",
+   "kind": "action",
+   "text": "Fahren Sie nicht durch überflutete Straßen. Schon eine geringe Wasserhöhe kann die Steuerung behindern.",
+   "short": "nicht durch überflutete Straßen fahren",
+   "seen": 206
+  },
+  {
+   "id": "BBK-ISC-050",
+   "kind": "action",
+   "text": "Halten Sie Abflüsse und Schächte frei, damit das Wasser abfließen kann.",
+   "short": "Abflüsse/Schächte freihalten",
+   "seen": 135
+  },
+  {
+   "id": "BBK-ISC-051",
+   "kind": "action",
+   "text": "Halten Sie Abstand zu beschädigten Gebäuden und Stromleitungen.",
+   "short": "Abstand zu beschädigten Gebäuden/Stromleitungen",
+   "seen": 53
+  },
+  {
+   "id": "BBK-ISC-052",
+   "kind": "action",
+   "text": "Halten Sie Abstand zu Bäumen und Gebäuden, von denen sich Dachlawinen lösen können.",
+   "short": "Abstand zu Bäumen/Gebäuden (Dachlawinen)",
+   "seen": 38
+  },
+  {
+   "id": "BBK-ISC-053",
+   "kind": "action",
+   "text": "Halten Sie Abstand zu Bäumen und Stromleitungen. Sie können unter der Schneelast abbrechen, entwurzeln bzw. abknicken.",
+   "short": "Abstand zu Bäumen/Stromleitungen (Schneelast)",
+   "seen": 1
+  },
+  {
+   "id": "BBK-ISC-056",
+   "kind": "action",
+   "text": "Achten Sie auf ausströmendes Gas. Ein Hinweis darauf können Zischgeräusche oder ein gastypischer Geruch sein. Benutzen Sie keine Streichhölzer, Feuerzeuge oder Ähnliches: Offenes Feuer kann in Kombination mit ausströmendem Gas zu Explosionen und Bränden führen.",
+   "short": "auf Gasgeruch/Zischen achten; kein offenes Feuer",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-058",
+   "kind": "action",
+   "text": "Schützen Sie sich vor der Sonne.",
+   "short": "vor Sonne schützen",
+   "seen": 6
+  },
+  {
+   "id": "BBK-ISC-059",
+   "kind": "action",
+   "text": "Schützen Sie sich vor direkter Sonneneinstrahlung (durch Aufenthalt im Schatten, Bekleidung, Kopfbedeckung etc.).",
+   "short": "vor Sonne schützen",
+   "seen": 12
+  },
+  {
+   "id": "BBK-ISC-060",
+   "kind": "action",
+   "text": "Halten Sie sich nach Möglichkeit in kühlen Räumen und Gebäuden auf.",
+   "short": "in kühlen Räumen bleiben",
+   "seen": 6
+  },
+  {
+   "id": "BBK-ISC-061",
+   "kind": "action",
+   "text": "Vermeiden Sie längere Aufenthalte und Aktivitäten im Freien.",
+   "short": "Aufenthalt im Freien kurz halten",
+   "seen": 12
+  },
+  {
+   "id": "BBK-ISC-063",
+   "kind": "action",
+   "text": "Trinken Sie viel Wasser und achten Sie auf leichtes Essen.",
+   "short": "viel trinken, leicht essen",
+   "seen": 9
+  },
+  {
+   "id": "BBK-ISC-066",
+   "kind": "action",
+   "text": "Kochen Sie das Wasser ab, bevor Sie es zum Trinken oder in der Küche verwenden.",
+   "short": "Leitungswasser vor Trinken/Kochen abkochen",
+   "seen": 182
+  },
+  {
+   "id": "BBK-ISC-067",
+   "kind": "action",
+   "text": "Trinken Sie kein Leitungswasser.",
+   "short": "kein Leitungswasser trinken",
+   "seen": 122
+  },
+  {
+   "id": "BBK-ISC-068",
+   "kind": "action",
+   "text": "Trinken Sie nur Mineralwasser aus der Flasche.",
+   "short": "nur Flaschenwasser trinken",
+   "seen": 44
+  },
+  {
+   "id": "BBK-ISC-069",
+   "kind": "action",
+   "text": "Vermeiden Sie jeden Hautkontakt mit Leitungswasser. Stellen Sie die Wasserzufuhr zu Ihrem Haus ab.",
+   "short": "kein Hautkontakt mit Leitungswasser, Hauswasser abstellen",
+   "seen": 1
+  },
+  {
+   "id": "BBK-ISC-070",
+   "kind": "action",
+   "text": "Nehmen Sie gefährdete Personen vorübergehend bei sich auf.",
+   "short": "Gefährdete aufnehmen",
+   "seen": 11
+  },
+  {
+   "id": "BBK-ISC-082",
+   "kind": "calm",
+   "text": "Es besteht keine Gefahr.",
+   "short": "keine Gefahr",
+   "seen": 365
+  },
+  {
+   "id": "BBK-ISC-083",
+   "kind": "action",
+   "text": "Halten Sie sämtliche Zugangswege zur Brandstelle frei.",
+   "short": "Zufahrten zur Brandstelle freihalten",
+   "seen": 92
+  },
+  {
+   "id": "BBK-ISC-084",
+   "kind": "action",
+   "text": "Betreten Sie keine verqualmten Räume. Dort können sich tödliche Gase bilden.",
+   "short": "verqualmte Räume nicht betreten (tödliche Gase)",
+   "seen": 27
+  },
+  {
+   "id": "BBK-ISC-085",
+   "kind": "action",
+   "text": "Suchen Sie Schutz in einem Gebäude.",
+   "short": "Schutz in Gebäude suchen",
+   "seen": 14
+  },
+  {
+   "id": "BBK-ISC-086",
+   "kind": "action",
+   "text": "Suchen Sie sofort Schutz in einem Gebäude.",
+   "short": "sofort Schutz in Gebäude suchen",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-087",
+   "kind": "action",
+   "text": "Schließen Sie Fenster und Türen und schalten Sie Lüftungen und Klimaanlagen ab.",
+   "short": "Fenster/Türen zu, Lüftung/Klima aus",
+   "seen": 447
+  },
+  {
+   "id": "BBK-ISC-088",
+   "kind": "action",
+   "text": "Bedecken Sie Mund und Nase mit einem improvisierten Atemschutz (Stofftuch, Kleidungsstück, OP-Maske).",
+   "short": "Mund/Nase bedecken (Tuch, Maske)",
+   "seen": 7
+  },
+  {
+   "id": "BBK-ISC-090",
+   "kind": "action",
+   "text": "Werfen Sie keine brennenden Zigaretten und Streichhölzer weg.",
+   "short": "keine Zigaretten/Streichhölzer wegwerfen",
+   "seen": 23
+  },
+  {
+   "id": "BBK-ISC-091",
+   "kind": "action",
+   "text": "Machen Sie im Freien kein Feuer.",
+   "short": "kein Feuer im Freien",
+   "seen": 11
+  },
+  {
+   "id": "BBK-ISC-092",
+   "kind": "action",
+   "text": "Verwenden Sie beim Grillen fest eingerichtete Feuerstellen. Versichern Sie sich, dass Ihr Feuer vollständig gelöscht ist, bevor Sie den Ort verlassen.",
+   "short": "nur an festen Feuerstellen grillen, Feuer ganz löschen",
+   "seen": 4
+  },
+  {
+   "id": "BBK-ISC-095",
+   "kind": "info",
+   "text": "Die Störung wird so schnell wie möglich behoben.",
+   "short": "",
+   "seen": 51
+  },
+  {
+   "id": "BBK-ISC-096",
+   "kind": "info",
+   "text": "Die Stromversorgung wird so schnell wie möglich wieder hergestellt.",
+   "short": "",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-097",
+   "kind": "action",
+   "text": "Reduzieren Sie Ihren Stromverbrauch über Akkus und Batterien auf das Nötigste.",
+   "short": "Akkus/Batterien sparen",
+   "seen": 51
+  },
+  {
+   "id": "BBK-ISC-098",
+   "kind": "action",
+   "text": "Schalten Sie alle netzbetriebenen Geräte aus.",
+   "short": "Netzgeräte ausschalten",
+   "seen": 8
+  },
+  {
+   "id": "BBK-ISC-099",
+   "kind": "action",
+   "text": "Reduzieren Sie Ihren Wasserverbrauch auf das Nötigste.",
+   "short": "Wasser sparen",
+   "seen": 9
+  },
+  {
+   "id": "BBK-ISC-102",
+   "kind": "action",
+   "text": "Erkundigen Sie sich über den Standort der Informationsstellen, die von den Behörden eingerichtet wurden.",
+   "short": "Infostellen der Behörden erfragen",
+   "seen": 5
+  },
+  {
+   "id": "BBK-ISC-103",
+   "kind": "info",
+   "text": "Wir melden, wenn die Gefahr vorüber ist.",
+   "short": "",
+   "seen": 11
+  },
+  {
+   "id": "BBK-ISC-108",
+   "kind": "action",
+   "text": "Gehen Sie schnell in Innenräume.",
+   "short": "schnell in Innenräume gehen",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-131",
+   "kind": "action",
+   "text": "Berühren Sie keine toten Tiere. Melden Sie Funde von toten Wildtieren den Behörden.",
+   "short": "tote Tiere nicht berühren, Funde melden",
+   "seen": 11
+  },
+  {
+   "id": "BBK-ISC-132",
+   "kind": "action",
+   "text": "Waschen Sie sich regelmäßig und gründlich die Hände.",
+   "short": "Hände gründlich waschen",
+   "seen": 12
+  },
+  {
+   "id": "BBK-ISC-134",
+   "kind": "action",
+   "text": "Vermeiden Sie Körperkontakt mit anderen Personen wie Begrüßungsküsse und Händeschütteln.",
+   "short": "Körperkontakt vermeiden",
+   "seen": 7
+  },
+  {
+   "id": "BBK-ISC-136",
+   "kind": "calm",
+   "text": "Es besteht kein Handlungsbedarf.",
+   "short": "kein Handlungsbedarf",
+   "seen": 13
+  },
+  {
+   "id": "BBK-ISC-142",
+   "kind": "action",
+   "text": "Halten Sie Ihr Notgepäck bereit.",
+   "short": "Notgepäck bereithalten",
+   "seen": 2
+  },
+  {
+   "id": "BBK-ISC-149",
+   "kind": "media",
+   "text": "Informieren Sie sich, zum Beispiel im Radio.",
+   "short": "Radio hören",
+   "seen": 22
+  },
+  {
+   "id": "BBK-ISC-151",
+   "kind": "action",
+   "text": "Schließen Sie vorsorglich Fenster und Türen.",
+   "short": "vorsorglich Fenster/Türen zu",
+   "seen": 57
+  },
+  {
+   "id": "BBK-ISC-152",
+   "kind": "media",
+   "text": "Informieren Sie sich, zum Beispiel im Lokalradio.",
+   "short": "Lokalradio hören",
+   "seen": 30
+  },
+  {
+   "id": "MH-P-001",
+   "kind": "action",
+   "text": "Schalten Sie Lüftungs- und Klimaanlagen ab.",
+   "short": "Lüftung/Klima aus",
+   "seen": null
+  },
+  {
+   "id": "MH-P-002",
+   "kind": "action",
+   "text": "Bitte schließen Sie sofort Fenster und Türen.",
+   "short": "sofort Fenster/Türen zu",
+   "seen": null
+  },
+  {
+   "id": "MH-P-003",
+   "kind": "media",
+   "text": "Informieren Sie sich über alle verfügbaren Medien.",
+   "short": "Medien verfolgen",
+   "seen": null
+  },
+  {
+   "id": "MH-P-004",
+   "kind": "media",
+   "text": "Schalten Sie Rundfunk und Fernsehen an.",
+   "short": "Radio/TV einschalten",
+   "seen": null
+  },
+  {
+   "id": "MH-P-005",
+   "kind": "action",
+   "text": "Halten Sie die Notrufnummern von Feuerwehr und Polizei für Notrufe frei.",
+   "short": "Notrufnummern freihalten",
+   "seen": null
+  },
+  {
+   "id": "MH-P-006",
+   "kind": "action",
+   "text": "Halten Sie die Notrufnummern 112 und 110 für echte Notrufe frei.",
+   "short": "Notruf 112/110 freihalten",
+   "seen": null
+  },
+  {
+   "id": "MH-P-007",
+   "kind": "action",
+   "text": "Achten Sie auf Lautsprecherdurchsagen.",
+   "short": "auf Lautsprecherdurchsagen achten",
+   "seen": null
+  },
+  {
+   "id": "MH-P-008",
+   "kind": "action",
+   "text": "Informieren Sie Ihre Nachbarn und leisten Sie bei Bedarf Hilfe!",
+   "short": "Nachbarn informieren, bei Bedarf helfen",
+   "seen": null
+  },
+  {
+   "id": "MH-P-009",
+   "kind": "action",
+   "text": "Ermöglichen Sie den Rettungskräften ungehinderten Zugang zum Einsatzgebiet!",
+   "short": "Rettungskräften Zugang freihalten",
+   "seen": null
+  },
+  {
+   "id": "MH-P-010",
+   "kind": "action",
+   "text": "Halten Sie Fenster und Türen geschlossen.",
+   "short": "Fenster/Türen zu",
+   "seen": null
+  },
+  {
+   "id": "MH-P-011",
+   "kind": "action",
+   "text": "Trinken Sie Leitungswasser nur abgekocht.",
+   "short": "Leitungswasser nur abgekocht trinken",
+   "seen": null
+  },
+  {
+   "id": "MH-P-012",
+   "kind": "action",
+   "text": "Informieren Sie bei Bedarf Ihre Nachbarn.",
+   "short": "bei Bedarf Nachbarn informieren",
+   "seen": null
+  },
+  {
+   "id": "MH-P-013",
+   "kind": "action",
+   "text": "Schließen Sie vorsorglich Fenster und Türen und schalten Sie Klima- und Lüftungsanlagen ab.",
+   "short": "vorsorglich Fenster/Türen zu, Lüftung/Klima aus",
+   "seen": null
+  },
+  {
+   "id": "MH-P-014",
+   "kind": "action",
+   "text": "Schließen Sie Fenster und Türen.",
+   "short": "Fenster/Türen zu",
+   "seen": null
+  },
+  {
+   "id": "MH-P-015",
+   "kind": "action",
+   "text": "Bitte informieren Sie Ihre unmittelbaren Nachbarn.",
+   "short": "Nachbarn informieren",
+   "seen": null
+  },
+  {
+   "id": "MH-P-016",
+   "kind": "action",
+   "text": "Legen Sie Kleidung und wichtige Dokumente/Medikamente bereit.",
+   "short": "Kleidung, Dokumente, Medikamente bereitlegen",
+   "seen": null
+  },
+  {
+   "id": "MH-P-017",
+   "kind": "media",
+   "text": "Lassen Sie das Radio eingeschaltet und achten Sie auf Durchsagen.",
+   "short": "Radio anlassen, auf Durchsagen achten",
+   "seen": null
+  },
+  {
+   "id": "MH-P-018",
+   "kind": "action",
+   "text": "Bringen Sie Ihre Fahrzeuge in höher gelegene Gebiete!",
+   "short": "Fahrzeuge in höhere Lagen bringen",
+   "seen": null
+  },
+  {
+   "id": "MH-P-019",
+   "kind": "action",
+   "text": "Blockieren Sie nicht den Notruf von Feuerwehr und Polizei durch Nachfragen.",
+   "short": "Notruf nicht durch Nachfragen blockieren",
+   "seen": null
+  },
+  {
+   "id": "MH-P-020",
+   "kind": "action",
+   "text": "Bitte begeben Sie sich im betroffenen Bereich sofort in geschlossene Räume.",
+   "short": "im betroffenen Bereich sofort in geschlossene Räume",
+   "seen": null
+  }
+ ]
+}
