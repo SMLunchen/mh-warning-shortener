@@ -42,6 +42,19 @@ MAX_BODY_BYTES = 512 * 1024
 MAX_TEXT_CHARS = 20000
 MIN_BUDGET = 40  # bytes: below this no message says anything
 MAX_PARTS_LIMIT = 10
+# Why something was left out, in the words of the person who reads the result.
+REASONS = {
+    "R-INFO-DROPPED": "sagt nichts zu tun",
+    "R-MEDIA-DROPPED": "Verweis auf die Medien, abgeschaltet",
+    "R-MEDIA-POINTER-ONCE": "Verweis auf die Medien ist schon genannt",
+    "R-CANCEL-ACTIONS-DROPPED": "Anweisung der beendeten Warnung",
+    "R-CANCEL-TEXT-DROPPED": "Text der beendeten Warnung",
+    "R-CANCEL-OPENING-DROPPED": "Vorspann der Entwarnung",
+    "R-EDITORIAL-DROPPED": "Hinweis für Redaktionen",
+    "R-ANNOUNCEMENT-DROPPED": "Ankündigung des Absenders",
+    "R-MORE-INFO-DROPPED": "bloßer Verweis auf weitere Informationen",
+    "R-DUPLICATE-DROPPED": "Wiederholung",
+}
 DLS_LABEL_BYTES = 128  # what one DAB dynamic label holds; the gateway puts a line break between labels
 
 _UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
@@ -113,23 +126,23 @@ def process(request: Any, media: str = "keep", cancel: str = "lead") -> dict[str
         return result
 
     if hashlib.sha256(text.encode("utf-8")).hexdigest() != request["input_sha256"]:
-        notes.append("input_sha256 does not match alert.warning.original_text")
+        notes.append("input_sha256 passt nicht zu alert.warning.original_text")
         return done("error")
     if not text.strip():
-        notes.append("no original text: signal only")
+        notes.append("Kein Originaltext: nur Signal")
         return done("unsupported")
     if len(text) > MAX_TEXT_CHARS:
-        notes.append("text longer than this processor accepts")
+        notes.append("Text länger, als dieser Processor annimmt")
         return done("unsupported")
     language = constraints.get("language")
     if isinstance(language, str) and not language.lower().startswith("de"):
-        notes.append(f"the table of standard sentences is German, requested {language}")
+        notes.append(f"Die Tabelle der Standardsätze ist deutsch, verlangt ist {language}")
         return done("unsupported")
     result["language"] = language if isinstance(language, str) else None
 
     budget = constraints["max_utf8_bytes"] - constraints["reserved_utf8_bytes"]
     if budget < MIN_BUDGET:
-        notes.append(f"byte budget of {budget} is too small for a message (at least {MIN_BUDGET})")
+        notes.append(f"Ein Budget von {budget} Bytes ist für eine Nachricht zu klein (mindestens {MIN_BUDGET})")
         return done("over_budget")
     allowed = constraints.get("max_parts")
     allowed = allowed if isinstance(allowed, int) and not isinstance(allowed, bool) and allowed >= 1 else 1
@@ -143,9 +156,11 @@ def process(request: Any, media: str = "keep", cancel: str = "lead") -> dict[str
     result["applied_rules"] = outcome.rules[:100]
     result["parts_needed"] = len(outcome.parts)
     for rule, start, end in outcome.dropped[:40]:
-        notes.append(f"left out by {rule}: [{start},{end})")
+        quote = " ".join(text[start:end].split())
+        quote = quote if len(quote) <= 90 else quote[:87].rstrip() + " …"
+        notes.append(f"Weggelassen – {REASONS.get(rule, rule)} ({rule}): „{quote}“")
     if not outcome.parts:
-        notes.append("nothing is left after the standard sentences without content were removed")
+        notes.append("Nach dem Entfernen der Standardsätze ohne Inhalt bleibt nichts übrig")
         return done("no_summary")
 
     sent = outcome.parts[:allowed]
@@ -156,14 +171,14 @@ def process(request: Any, media: str = "keep", cancel: str = "lead") -> dict[str
     ][:500]  # fmt: skip
     if len(outcome.parts) > target:
         # Said, not hidden: this service cannot condense the free text of a warning.
-        notes.append(f"target of {target} messages missed: {len(outcome.parts)} needed, the free text is kept word for word")
+        notes.append(f"Ziel von {target} Nachrichten verfehlt: {len(outcome.parts)} nötig. Der freie Text bleibt im Wortlaut.")
     if len(outcome.parts) <= allowed:
         return done("candidate")
     result["incomplete"] = True
     result["critical_omissions"] = [
         f"{piece.label}@[{piece.start},{piece.end})" for pieces in outcome.pieces[allowed:] for piece in pieces
     ][:100]  # fmt: skip
-    notes.append(f"needs {len(outcome.parts)} messages of {budget} bytes, {allowed} allowed")
+    notes.append(f"Braucht {len(outcome.parts)} Nachrichten zu je {budget} Bytes, erlaubt sind {allowed}.")
     return done("over_budget")
 
 

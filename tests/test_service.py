@@ -42,8 +42,10 @@ def test_two_messages_allowed_gives_a_complete_candidate():
     assert "BBK-ISC-087" in answer["applied_rules"] and answer["schema_version"] == "1.1"
     # The aim of the operator is known and a miss is said, not hidden.
     missed = process(request(FIRE, max_parts=4, target_parts=1))
-    assert missed["status"] == "candidate" and any("target of 1 messages missed" in note for note in missed["diagnostics"]["notes"])
-    assert not any("target" in note for note in process(request(FIRE, max_parts=4, target_parts=2))["diagnostics"]["notes"])
+    assert missed["status"] == "candidate" and any("Ziel von 1 Nachrichten verfehlt: 2 nötig" in note for note in missed["diagnostics"]["notes"])
+    assert not any("Ziel" in note for note in process(request(FIRE, max_parts=4, target_parts=2))["diagnostics"]["notes"])
+    # What was left out is named with its reason and its wording, for the person who reads the result.
+    assert "Weggelassen – sagt nichts zu tun (R-INFO-DROPPED): „Wir informieren Sie, wenn die Gefahr vorüber ist.“" in missed["diagnostics"]["notes"]
 
 
 def test_text_from_dynamic_labels_is_put_together_again():

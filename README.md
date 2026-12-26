@@ -41,7 +41,8 @@ geht dabei nie verloren. Wie ein Sender wirklich umbricht, ist am Signal noch zu
 Alles, was nicht in der Tabelle steht, bleibt **Wort für Wort**. Es wird nichts umformuliert,
 also auch nichts erfunden, keine Verneinung verloren und kein Ortsname verändert. Derselbe
 Text ergibt immer dasselbe Ergebnis. Jedes Stück der Ausgabe nennt die Stelle im Original,
-von der es stammt, und alles Weggelassene wird mit Regel und Stelle gemeldet.
+von der es stammt, und alles Weggelassene wird mit Grund und Wortlaut gemeldet
+(`diagnostics.notes`, auf Deutsch, für den, der das Ergebnis in der Oberfläche des Gateways liest).
 
 ```
 $ python -m shortener try < warnung.txt
